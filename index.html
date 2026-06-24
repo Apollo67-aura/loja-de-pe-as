@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoPeças Online</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #0f0f0f;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #e10600;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      color: #e10600;
+      font-size: 22px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #e10600;
+    }
+
+    .hero {
+      padding: 80px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #111, #1a1a1a);
+    }
+
+    .hero h2 {
+      font-size: 36px;
+      color: #e10600;
+    }
+
+    .hero p {
+      margin-top: 10px;
+      color: #ccc;
+    }
+
+    .section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #e10600;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #333;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #e10600;
+    }
+
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .price {
+      color: #00ff88;
+      font-weight: bold;
+      margin-top: 5px;
+    }
+
+    .about, .contact {
+      background: #151515;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    input, textarea {
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      outline: none;
+    }
+
+    button {
+      background: #e10600;
+      color: white;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #b30500;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid #333;
+      color: #777;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>AutoPeças Online</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Peças de qualidade para o seu carro</h2>
+    <p>Encontre freios, filtros, pneus e muito mais com os melhores preços.</p>
+  </section>
+
+  <section class="section" id="catalogo">
+    <h2>Catálogo de Peças</h2>
+    <div class="grid">
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x150" alt="Freios">
+        <div class="card-content">
+          <h3>Freios</h3>
+          <p>Sistema de freio completo</p>
+          <p class="price">R$ 250,00</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x150" alt="Filtros">
+        <div class="card-content">
+          <h3>Filtros</h3>
+          <p>Filtro de óleo e ar</p>
+          <p class="price">R$ 80,00</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x150" alt="Pneus">
+        <div class="card-content">
+          <h3>Pneus</h3>
+          <p>Pneus para todos os modelos</p>
+          <p class="price">R$ 400,00</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x150" alt="Óleo">
+        <div class="card-content">
+          <h3>Óleo</h3>
+          <p>Óleo lubrificante premium</p>
+          <p class="price">R$ 40,00</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section" id="sobre">
+    <h2>Sobre Nós</h2>
+    <div class="about">
+      <p>
+        A AutoPeças Online é especializada na venda de peças automotivas de alta qualidade.
+        Nosso objetivo é oferecer os melhores produtos com preços acessíveis e entrega rápida.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="contato">
+    <h2>Contato</h2>
+    <div class="contact">
+      <form>
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu email" required>
+        <textarea rows="5" placeholder="Sua mensagem"></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 AutoPeças Online - Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
